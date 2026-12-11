@@ -64,6 +64,11 @@ CSV字段建议：case_id、field、value、unit、evidence_status、notes。当
 - Pinterest指南/旁证：[来源页](https://guide.pinterest.com/design/geography-infographics/)
 - 作者与发布日期：原作者、发布日期待核；Pinterest页面当前无法展开
 - 图片归档/授权：未下载第三方图片；仅保留链接。公开Pin不等于允许再发布。
+
+#### 检索候选图片（非原Pin核验）
+![七大洲名称标注地图](https://clipart-library.com/2023/seven-continents-of-the-world-geography-clipart-19837.jpg)
+- 图片来源：Clipart Library 七大洲标注地图（[打开来源页](https://clipart-library.com/clipart/continents-cliparts-1.htm)）。
+- 核验说明：该图与本案例的主题/结构描述相符，可作为视觉参照；但目前无法证明它就是该 Pinterest Pin 的原始图片，因此不替代原Pin图，也不据此推定作者或授权。
 - 证据等级：中高
 
 ### 五大基础类型主归属（单选）
