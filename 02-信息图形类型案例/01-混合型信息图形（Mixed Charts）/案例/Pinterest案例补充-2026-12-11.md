@@ -107,3 +107,18 @@ CSV字段建议：case_id、field、value、unit、evidence_status、notes。当
 | original_data |  | 待原图复核 |
 | author_and_date |  | 待核验 |
 | license | 未取得再发布许可 | 已记录 |
+
+
+#### 检索候选图片（非原Pin核验）｜CASE-73
+
+![比利时经济地图与行业图表候选图](https://i.pinimg.com/originals/b9/43/35/b9433501ef95eb29a92dec595a2d78a1.jpg)
+
+- 图片来源：[Pinterest候选Pin](https://id.pinterest.com/pin/66568900738891209/)
+- 匹配说明：同为比利时地图、行业经济信息与统计图表组合，主题及结构接近；但不是已确认的原始 CASE-73 Pin 图片，不能替代原始来源。
+
+#### 检索候选图片（非原Pin核验）｜CASE-74
+
+![商业分析仪表盘候选图](https://images.squarespace-cdn.com/content/v1/6713cb13b0b7ff237e34d66b/447be838-43e9-4416-b95a-e371a5925af8/Dashboard%2BDesigns.png)
+
+- 图片来源：[JDRS](https://www.jdrs.co.za/)
+- 匹配说明：具有蓝色商业分析面板、图表模块与指标卡片，适合作为仪表盘结构参考；不是已确认的原始 CASE-74 图片。

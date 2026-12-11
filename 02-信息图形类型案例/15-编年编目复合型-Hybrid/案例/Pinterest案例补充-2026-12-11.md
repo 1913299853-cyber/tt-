@@ -107,3 +107,11 @@ CSV字段建议：case_id、field、value、unit、evidence_status、notes。当
 | original_data |  | 待原图复核 |
 | author_and_date |  | 待核验 |
 | license | 未取得再发布许可 | 已记录 |
+
+
+#### 检索候选图片（非原Pin核验）｜CASE-78
+
+![自然历史博物馆演化时间轴展墙候选图](https://mir-s3-cdn-cf.behance.net/projects/max_808/93906759466323.5a2357a7c9068.jpg)
+
+- 图片来源：[Behance｜Timeline: Museum of Natural History](https://www.behance.net/gallery/59466323/Timeline-Museum-of-Natural-History)
+- 匹配说明：博物馆墙面展示地球生命演化时间轴，具有横向年代带、阶段分区和生物图像；与 CASE-78 的“演化主题墙面时间轴”相近，但不是已确认的原始 Pinterest Pin 图片。
