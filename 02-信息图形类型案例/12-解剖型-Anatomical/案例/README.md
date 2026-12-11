@@ -2,7 +2,7 @@
 
 [标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [全部表现标签](../../README.md) · [按基础逻辑查案例](../../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
 
-共 8 例。点击案例名查看图文分析与数据预览。
+共 10 例。点击案例名查看图文分析与数据预览。
 
 | 编号 | 案例报告 | 基础逻辑 | 图片 | 基础数据 |
 | --- | --- | --- | --- | --- |
@@ -14,3 +14,11 @@
 | CASE-48 | [Não abaixe a cabeça para o celular｜低头看手机的身体影响](CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-%E4%BD%8E%E5%A4%B4%E7%9C%8B%E6%89%8B%E6%9C%BA%E7%9A%84%E8%BA%AB%E4%BD%93%E5%BD%B1%E5%93%8D/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-%E4%BD%8E%E5%A4%B4%E7%9C%8B%E6%89%8B%E6%9C%BA%E7%9A%84%E8%BA%AB%E4%BD%93%E5%BD%B1%E5%93%8D/%E5%8E%9F%E5%9B%BE/3.26.jpg) | [CSV](CASE-48-N-o-abaixe-a-cabe-a-para-o-celular-%E4%BD%8E%E5%A4%B4%E7%9C%8B%E6%89%8B%E6%9C%BA%E7%9A%84%E8%BA%AB%E4%BD%93%E5%BD%B1%E5%93%8D/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
 | CASE-50 | [妙方止咳｜Prescription of relieving cough](CASE-50-%E5%A6%99%E6%96%B9%E6%AD%A2%E5%92%B3-Prescription-of-relieving-cough/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-50-%E5%A6%99%E6%96%B9%E6%AD%A2%E5%92%B3-Prescription-of-relieving-cough/%E5%8E%9F%E5%9B%BE/4.25%201.jpg) | [CSV](CASE-50-%E5%A6%99%E6%96%B9%E6%AD%A2%E5%92%B3-Prescription-of-relieving-cough/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
 | CASE-55 | [Personalized Medicine｜个性化医疗](CASE-55-Personalized-Medicine-%E4%B8%AA%E6%80%A7%E5%8C%96%E5%8C%BB%E7%96%97/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-55-Personalized-Medicine-%E4%B8%AA%E6%80%A7%E5%8C%96%E5%8C%BB%E7%96%97/%E5%8E%9F%E5%9B%BE/5.6.jpg) | [CSV](CASE-55-Personalized-Medicine-%E4%B8%AA%E6%80%A7%E5%8C%96%E5%8C%BB%E7%96%97/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
+
+
+## 2026-12-11｜Pinterest案例补充（2例）
+
+| 编号 | 案例报告 | 基础逻辑 | 图片/来源 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-95 | [地理地貌特征标注海报](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
+| CASE-96 | [拼图隐喻的构造板块结构图](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [地理图型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/05-%E5%9C%B0%E7%90%86%E5%9B%BE%E5%BD%A2%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
