@@ -26,14 +26,18 @@
 
 本批新增6例。每例均保留Pinterest关键词检索入口、可追溯的原作/报道来源，以及2016年研究论文中的历史Pin it记录。Pinterest搜索链接不是单独Pin永久链接；未能核实的图片细节、作者日期与授权均明确留空。
 
-| CASE | 对应类别 | 案例 | Pinterest历史Pin it记录 | 原作/说明 |
-|---|---|---|---:|---|
-| CASE-107 | 05-流程图型 | Should I Text Him? 要不要给他发短信决策流程图 | 3,375 | [Becca Clason作品报道](https://www.bustle.com/articles/59368-should-i-text-him-or-her-this-flowchart-will-walk-you-through-the-harrowing-process-of) |
-| CASE-108 | 11-文字可视化 | 11 Untranslatable Words 11个难以直译的文化词汇 | 7,331 | [Aerogramme转载与作品介绍](https://www.aerogrammestudio.com/2013/10/13/11-untranslatable-words-from-other-cultures/) |
-| CASE-109 | 15-编年编目复合型 | The Evolution of the Geek 极客身份演变图 | 3,166 | [Wired报道](https://www.wired.com/2011/08/the-evolution-of-the-geek/) |
-| CASE-110 | 09-层级表现型 | The World of Beer 啤酒类型知识分类图 | 3,249 | [2012作品介绍](https://cooldailyinfographic.wordpress.com/2012/04/04/the-world-of-beer-daily-infographic/) |
-| CASE-111 | 10-单一图表型 | What Are The Odds? 你存在的概率 | 1,606 | [Sofya Yampolsky作品页](https://www.behance.net/gallery/10049693/What-Are-The-Odds-Infographic) |
-| CASE-112 | 06-比较型 | A Tale of Two Cows 两头牛的经济制度比较 | 630 | [作品说明](https://www.visualistan.com/2015/12/a-tale-of-two-cows-infographic.html) |
+| CASE | 对应类别 | 案例 | Pinterest历史Pin it记录 | 图片预览 | 原作/说明 |
+|---|---|---|---:|---|---|
+| CASE-107 | 05-流程图型 | Should I Text Him? 要不要给他发短信决策流程图 | 3,375 | ![CASE-107图片](https://thumbnails-visually.netdna-ssl.com/ShouldITextHimFlowchart_50a68cf36d200_w900.jpg) | [Becca Clason作品报道](https://www.bustle.com/articles/59368-should-i-text-him-or-her-this-flowchart-will-walk-you-through-the-harrowing-process-of) |
+| CASE-108 | 11-文字可视化 | 11 Untranslatable Words 11个难以直译的文化词汇 | 7,331 | ![CASE-108图片](https://i0.wp.com/thumbnails.visually.netdna-cdn.com/11-untranslatable-words-from-other-cultures_52152bbe65e85_w587.png?w=1440) | [Aerogramme转载与作品介绍](https://www.aerogrammestudio.com/2013/10/13/11-untranslatable-words-from-other-cultures/) |
+| CASE-109 | 15-编年编目复合型 | The Evolution of the Geek 极客身份演变图 | 3,166 | ![CASE-109图片](https://media.wired.com/photos/59328a85a312645844995b2a/3:2/w_2560,c_limit/ft-geek-10-20-1-660x1615.jpg) | [Wired报道](https://www.wired.com/2011/08/the-evolution-of-the-geek/) |
+| CASE-110 | 09-层级表现型 | The World of Beer 啤酒类型知识分类图 | 3,249 | ![CASE-110图片](https://cdn.shopify.com/s/files/1/0068/6272/files/BeerVarietiesPrint_zoom.jpg) | [2012作品介绍](https://cooldailyinfographic.wordpress.com/2012/04/04/the-world-of-beer-daily-infographic/) |
+| CASE-111 | 10-单一图表型 | What Are The Odds? 你存在的概率 | 1,606 | ![CASE-111图片](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/93e31110049693.560dea1bf00ef.png) | [Sofya Yampolsky作品页](https://www.behance.net/gallery/10049693/What-Are-The-Odds-Infographic) |
+| CASE-112 | 06-比较型 | A Tale of Two Cows 两头牛的经济制度比较 | 630 | ![CASE-112图片](https://s-media-cache-ak0.pinimg.com/originals/dc/b5/72/dcb572113c4688037dd610b010ebef03.jpg) | [Visualistan作品说明](https://www.visualistan.com/2015/12/a-tale-of-two-cows-infographic.html) |
+
+
+
+> 图片补充说明：CASE-107—CASE-112现加入可追溯来源页中的图片预览外链（不将第三方图片文件复制进仓库）。CASE-107—108使用报道页所载缩略图；CASE-109使用 WIRED 页面原图；CASE-110 使用作品介绍页链接到的图像；CASE-111 使用作者 Behance 项目图；CASE-112 使用 Visualistan 页面展示的图片地址。外链可能因原站策略变化而失效，图片展示不等于取得再发布授权。
 
 ## Pinterest传播证据说明
 上述Pin it数值来自 Dunlap 与 Lowenthal 的2016年论文《Getting Graphic About Infographics》表格，是该研究采样时记录的历史数据，不代表当前平台热度，也不能证明现存某一Pin链接仍有效。论文：[原文PDF第6页](https://patricklowenthal.com/publications/2016/2016--Getting-Graphic-About-Infographics.pdf#page=6)。
