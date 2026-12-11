@@ -16,3 +16,10 @@
 | --- | --- | --- | --- | --- |
 | CASE-91 | [零售调查圆形图表与58%重点数字](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
 | CASE-92 | [拥有最多时区的国家排名图](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
+
+
+## 2026-12-11｜Figma案例补充
+
+| 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-116 | [Football Team Skills｜足球队能力雷达图](CASE-116-Football-Team-Skills-足球队能力雷达图/分析.md) | 编目型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/9237bb7d6ccf7e1b4f54b22710b9ae88103acaa6-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |

@@ -25,3 +25,11 @@
 | --- | --- | --- | --- | --- |
 | CASE-73 | [比利时地图与行业图表组合](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [地理图型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/05-%E5%9C%B0%E7%90%86%E5%9B%BE%E5%BD%A2%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
 | CASE-74 | [All About Business 蓝色图表仪表盘](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
+
+
+## 2026-12-11｜Figma案例补充
+
+| 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-114 | [Plastic Waste Statistical Infographic｜塑料废弃物统计信息图](CASE-114-Plastic-Waste-塑料废弃物统计信息图/分析.md) | 编目型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/10644658c74d603bdde51d8abbf3a3d670b458e8-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
+| CASE-115 | [Budapest Tourism Infographic｜布达佩斯旅游信息图](CASE-115-Budapest-Tourism-布达佩斯旅游信息图/分析.md) | 地理图型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/eb77fac0105bcbb56c56126a0f9ecf760840ed45-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
