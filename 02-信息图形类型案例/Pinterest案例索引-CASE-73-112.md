@@ -1,4 +1,6 @@
-# Pinterest案例补充索引｜CASE-73—CASE-106
+# Pinterest案例索引｜CASE-73—CASE-112
+
+本索引统一收录目前补充的40个Pinterest相关案例，按信息图形表现类别排列。每个案例的A—E分析、结构线索与证据说明见对应类别文件。
 
 每个表现标签新增2例，具体A—E分析和结构线索见对应文件。
 
@@ -20,9 +22,25 @@
 - [16-三维型-3D](./16-%E4%B8%89%E7%BB%B4%E5%9E%8B-3D/案例/Pinterest案例补充-2026-12-11.md)：CASE-103 四步山体路径图；CASE-104 Mark Simmons 三维视觉简历
 - [17-词云信息图-Word-Cloud](./17-%E8%AF%8D%E4%BA%91%E4%BF%A1%E6%81%AF%E5%9B%BE-Word-Cloud/案例/Pinterest案例补充-2026-12-11.md)：CASE-105 2025新年愿望词云；CASE-106 2025透明底文字造型组合（词云边界候选）
 
-## 证据与版权说明
-Pinterest官方指南提供了案例描述和Pin链接，但部分Pin页面在本次检索环境中无法展开；作者、日期、完整原图、数据来源和授权均需人工复核。未将第三方图片复制到仓库。CASE-104为低置信度3D简历候选，CASE-106为文字造型/词云边界候选。
+## CASE-107—CASE-112
 
+本批新增6例。每例均保留Pinterest关键词检索入口、可追溯的原作/报道来源，以及2016年研究论文中的历史Pin it记录。Pinterest搜索链接不是单独Pin永久链接；未能核实的图片细节、作者日期与授权均明确留空。
 
-## 第二批补充
-- [Pinterest案例补充索引｜第二批 CASE-107—CASE-112](Pinterest案例补充索引-CASE-107-112.md)
+| CASE | 对应类别 | 案例 | Pinterest历史Pin it记录 | 原作/说明 |
+|---|---|---|---:|---|
+| CASE-107 | 05-流程图型 | Should I Text Him? 要不要给他发短信决策流程图 | 3,375 | [Becca Clason作品报道](https://www.bustle.com/articles/59368-should-i-text-him-or-her-this-flowchart-will-walk-you-through-the-harrowing-process-of) |
+| CASE-108 | 11-文字可视化 | 11 Untranslatable Words 11个难以直译的文化词汇 | 7,331 | [Aerogramme转载与作品介绍](https://www.aerogrammestudio.com/2013/10/13/11-untranslatable-words-from-other-cultures/) |
+| CASE-109 | 15-编年编目复合型 | The Evolution of the Geek 极客身份演变图 | 3,166 | [Wired报道](https://www.wired.com/2011/08/the-evolution-of-the-geek/) |
+| CASE-110 | 09-层级表现型 | The World of Beer 啤酒类型知识分类图 | 3,249 | [2012作品介绍](https://cooldailyinfographic.wordpress.com/2012/04/04/the-world-of-beer-daily-infographic/) |
+| CASE-111 | 10-单一图表型 | What Are The Odds? 你存在的概率 | 1,606 | [Sofya Yampolsky作品页](https://www.behance.net/gallery/10049693/What-Are-The-Odds-Infographic) |
+| CASE-112 | 06-比较型 | A Tale of Two Cows 两头牛的经济制度比较 | 630 | [作品说明](https://www.visualistan.com/2015/12/a-tale-of-two-cows-infographic.html) |
+
+## Pinterest传播证据说明
+上述Pin it数值来自 Dunlap 与 Lowenthal 的2016年论文《Getting Graphic About Infographics》表格，是该研究采样时记录的历史数据，不代表当前平台热度，也不能证明现存某一Pin链接仍有效。论文：[原文PDF第6页](https://patricklowenthal.com/publications/2016/2016--Getting-Graphic-About-Infographics.pdf#page=6)。
+
+## 证据、传播数据与版权说明
+
+- CASE-73—CASE-106：部分Pinterest Pin页面在检索环境中无法展开；作者、日期、完整原图、数据来源和授权仍需人工复核。CASE-104为低置信度3D简历候选，CASE-106为文字造型/词云边界候选。
+- CASE-107—CASE-112：Pinterest链接为关键词检索入口，不是单独Pin永久链接；未能核实的图片细节、作者日期与授权明确留空。
+- CASE-107—CASE-112表中的Pin it数值来自Dunlap与Lowenthal于2016年发表的《Getting Graphic About Infographics》表格，是研究采样时记录的历史数据，不代表当前平台热度，也不能证明现存某一Pin链接仍有效。 [论文原文PDF第6页](https://patricklowenthal.com/publications/2016/2016--Getting-Graphic-About-Infographics.pdf#page=6)。
+- 未将第三方图片复制到仓库。原作来源用于核对作品内容；没有明确许可时只保留链接与文字分析。
