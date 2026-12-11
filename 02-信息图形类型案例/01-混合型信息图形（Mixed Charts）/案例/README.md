@@ -2,7 +2,7 @@
 
 [标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [全部表现标签](../../README.md) · [按基础逻辑查案例](../../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
 
-共 11 例。点击案例名查看图文分析与数据预览。
+共 13 例。点击案例名查看图文分析与数据预览。
 
 | 编号 | 案例报告 | 基础逻辑 | 图片 | 基础数据 |
 | --- | --- | --- | --- | --- |
@@ -17,3 +17,11 @@
 | CASE-44 | [The hunters and the hunted｜捕鲸者与鲸](CASE-44-The-hunters-and-the-hunted-%E6%8D%95%E9%B2%B8%E8%80%85%E4%B8%8E%E9%B2%B8/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-44-The-hunters-and-the-hunted-%E6%8D%95%E9%B2%B8%E8%80%85%E4%B8%8E%E9%B2%B8/%E5%8E%9F%E5%9B%BE/3.19.jpg) | [CSV](CASE-44-The-hunters-and-the-hunted-%E6%8D%95%E9%B2%B8%E8%80%85%E4%B8%8E%E9%B2%B8/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
 | CASE-49 | [全球气候变暖｜Global warming](CASE-49-%E5%85%A8%E7%90%83%E6%B0%94%E5%80%99%E5%8F%98%E6%9A%96-Global-warming/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-49-%E5%85%A8%E7%90%83%E6%B0%94%E5%80%99%E5%8F%98%E6%9A%96-Global-warming/%E5%8E%9F%E5%9B%BE/4.23.jpg) | [CSV](CASE-49-%E5%85%A8%E7%90%83%E6%B0%94%E5%80%99%E5%8F%98%E6%9A%96-Global-warming/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
 | CASE-51 | [Is it time to pull the plug?｜是否该拔掉插头](CASE-51-Is-it-time-to-pull-the-plug-%E6%98%AF%E5%90%A6%E8%AF%A5%E6%8B%94%E6%8E%89%E6%8F%92%E5%A4%B4/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-51-Is-it-time-to-pull-the-plug-%E6%98%AF%E5%90%A6%E8%AF%A5%E6%8B%94%E6%8E%89%E6%8F%92%E5%A4%B4/%E5%8E%9F%E5%9B%BE/4.25.jpg) | [CSV](CASE-51-Is-it-time-to-pull-the-plug-%E6%98%AF%E5%90%A6%E8%AF%A5%E6%8B%94%E6%8E%89%E6%8F%92%E5%A4%B4/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
+
+
+## 2026-12-11｜Pinterest案例补充（2例）
+
+| 编号 | 案例报告 | 基础逻辑 | 图片/来源 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-73 | [比利时地图与行业图表组合](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [地理图型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/05-%E5%9C%B0%E7%90%86%E5%9B%BE%E5%BD%A2%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
+| CASE-74 | [All About Business 蓝色图表仪表盘](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [来源与分析](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) | [结构线索](Pinterest%E6%A1%88%E4%BE%8B%E8%A1%A5%E5%85%85-2026-12-11.md) |
