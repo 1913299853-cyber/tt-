@@ -2,7 +2,7 @@
 
 [标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [全部表现标签](../../README.md) · [按基础逻辑查案例](../../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
 
-共 13 例。点击案例名查看图文分析与数据预览。
+共 16 例。点击案例名查看图文分析与数据预览。
 
 | 编号 | 案例报告 | 基础逻辑 | 图片 | 基础数据 |
 | --- | --- | --- | --- | --- |
@@ -33,3 +33,10 @@
 | --- | --- | --- | --- | --- |
 | CASE-114 | [Plastic Waste Statistical Infographic｜塑料废弃物统计信息图](CASE-114-Plastic-Waste-塑料废弃物统计信息图/分析.md) | 编目型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/10644658c74d603bdde51d8abbf3a3d670b458e8-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
 | CASE-115 | [Budapest Tourism Infographic｜布达佩斯旅游信息图](CASE-115-Budapest-Tourism-布达佩斯旅游信息图/分析.md) | 地理图型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/eb77fac0105bcbb56c56126a0f9ecf760840ed45-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
+
+
+## 2026-12-11｜Figma案例补充（CASE-120）
+
+| 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-120 | [My Life in Berkeley｜我的伯克利生活信息图](CASE-120-My-Life-in-Berkeley-我的伯克利生活信息图/分析.md) | 编目型（初判） | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/f6f0505be1e5d789f45786eeea783bd1fbd6a93d-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |

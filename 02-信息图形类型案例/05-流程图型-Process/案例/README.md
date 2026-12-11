@@ -2,7 +2,7 @@
 
 [标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [全部表现标签](../../README.md) · [按基础逻辑查案例](../../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
 
-共 5 例。点击案例名查看图文分析与数据预览。
+共 9 例。点击案例名查看图文分析与数据预览。
 
 | 编号 | 案例报告 | 基础逻辑 | 图片 | 基础数据 |
 | --- | --- | --- | --- | --- |
@@ -18,3 +18,12 @@
 | 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
 | --- | --- | --- | --- | --- |
 | CASE-117 | [User Journey Infographic｜用户旅程信息图](CASE-117-User-Journey-用户旅程信息图/分析.md) | 编目型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/4e83ab728eafb90c94f7e6500798792de0d4e097-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
+
+
+## 2026-12-11｜Figma案例补充（CASE-119、122、123）
+
+| 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-119 | [Project Roadmap｜项目路线图](CASE-119-Project-Roadmap-项目路线图/分析.md) | 编目型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/b1724c0abf27b23bbc4e776ac3f14955bf488c09-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
+| CASE-122 | [OS Flowchart｜操作系统生态流程图](CASE-122-OS-Flowchart-操作系统生态流程图/分析.md) | 编目型（待核验） | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/67138362fc430fbc814b1fe8c4e53154b3900709-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
+| CASE-123 | [Tea Infographic｜茶叶加工六步骤](CASE-123-Tea-Infographic-茶叶加工六步骤/分析.md) | 编目型 | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/29571a2a5547bad32d9192ee82f74a1e21a65311-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
