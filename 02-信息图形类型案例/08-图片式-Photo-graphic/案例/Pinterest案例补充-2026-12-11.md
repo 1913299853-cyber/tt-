@@ -107,3 +107,12 @@ CSV字段建议：case_id、field、value、unit、evidence_status、notes。当
 | original_data |  | 待原图复核 |
 | author_and_date |  | 待核验 |
 | license | 未取得再发布许可 | 已记录 |
+
+
+
+#### 检索候选图片（非原Pin核验）｜CASE-87
+
+![水电知识展览说明面板候选图](https://static.wixstatic.com/media/fa95e9_3673263a85104bed949f77a44f9acf1b~mv2.jpg/v1/fill/w_1920%2Ch_1150%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/fa95e9_3673263a85104bed949f77a44f9acf1b~mv2.jpg)
+
+- 图片来源：[Xplore Design｜Hoover Dam Infographics](https://www.xplore.design/hoover-infographics-portfolio)
+- 匹配说明：同属水电主题的展览信息图面板，包含设备剖面、能量流动和解释性文字；不是已确认的原始 CASE-87 图片。

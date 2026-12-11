@@ -112,3 +112,12 @@ CSV字段建议：case_id、field、value、unit、evidence_status、notes。当
 | original_data |  | 待原图复核 |
 | author_and_date |  | 待核验 |
 | license | 未取得再发布许可 | 已记录 |
+
+
+
+#### 同类作品对照图（非原Pin、非原作品）｜CASE-104
+
+![Bruno Simon 交互式三维简历作品](https://uploads-ssl.webflow.com/56c10d0911eb064f4182da2b/645209a8c051be05aa02fa0f_141d6e82.png)
+
+- 图片来源：[Bruno Simon Interactive 3D Résumé Game](https://www.gamification-now.ru/cases/bruno-simon-interaktivnoe-rezyume-igra-francuzskogo-razrabotchika-bruno-saymona)
+- 匹配说明：同属三维空间化简历／个人作品展示，可作为 CASE-104「Mark Simmons 3D Curriculum Vitae」的同类形式对照；不是 Mark Simmons 的作品，也不是原始 Pinterest Pin。

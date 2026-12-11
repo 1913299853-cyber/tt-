@@ -2,7 +2,7 @@
 
 [标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [全部表现标签](../../README.md) · [按基础逻辑查案例](../../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
 
-共 5 例。点击案例名查看图文分析与数据预览。
+共 6 例。点击案例名查看图文分析与数据预览。
 
 | 编号 | 案例报告 | 基础逻辑 | 图片 | 基础数据 |
 | --- | --- | --- | --- | --- |
@@ -11,3 +11,10 @@
 | CASE-26 | [桃花坞年画｜传统木版年画](CASE-26-%E6%A1%83%E8%8A%B1%E5%9D%9E%E5%B9%B4%E7%94%BB%E5%88%B6%E4%BD%9C%E4%B8%8E%E6%96%87%E5%8C%96/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-26-%E6%A1%83%E8%8A%B1%E5%9D%9E%E5%B9%B4%E7%94%BB%E5%88%B6%E4%BD%9C%E4%B8%8E%E6%96%87%E5%8C%96/%E5%8E%9F%E5%9B%BE/2.26.jpg) | [CSV](CASE-26-%E6%A1%83%E8%8A%B1%E5%9D%9E%E5%B9%B4%E7%94%BB%E5%88%B6%E4%BD%9C%E4%B8%8E%E6%96%87%E5%8C%96/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
 | CASE-33 | [睡前活动与助眠](CASE-33-%E7%9D%A1%E5%89%8D%E6%B4%BB%E5%8A%A8%E4%B8%8E%E5%8A%A9%E7%9C%A0/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-33-%E7%9D%A1%E5%89%8D%E6%B4%BB%E5%8A%A8%E4%B8%8E%E5%8A%A9%E7%9C%A0/%E5%8E%9F%E5%9B%BE/3.6.jpg) | [CSV](CASE-33-%E7%9D%A1%E5%89%8D%E6%B4%BB%E5%8A%A8%E4%B8%8E%E5%8A%A9%E7%9C%A0/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
 | CASE-53 | [Fresh Noodles!｜拉面知识与制作](CASE-53-Fresh-Noodles-%E6%8B%89%E9%9D%A2%E7%9F%A5%E8%AF%86%E4%B8%8E%E5%88%B6%E4%BD%9C/%E5%88%86%E6%9E%90.md) | [编目型](../../../01-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E9%80%BB%E8%BE%91/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md) | [原图](CASE-53-Fresh-Noodles-%E6%8B%89%E9%9D%A2%E7%9F%A5%E8%AF%86%E4%B8%8E%E5%88%B6%E4%BD%9C/%E5%8E%9F%E5%9B%BE/4b38e194c1b680c2b1affc2ce9199c78.jpg) | [CSV](CASE-53-Fresh-Noodles-%E6%8B%89%E9%9D%A2%E7%9F%A5%E8%AF%86%E4%B8%8E%E5%88%B6%E4%BD%9C/%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE.csv) |
+
+
+## 2026-12-11｜GDUSA案例补充（CASE-126）
+
+| 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-126 | [How to Decode Food Labels｜食品标签解读](CASE-126-How-to-Decode-Food-Labels-食品标签解读/分析.md) | 编目型（初判） | [作品原图](https://vdvgnrykwiujoqpefjje.supabase.co/storage/v1/object/public/project-images/HWDA26/22676-01.jpg) | 解释性图示；无完整数据表 |

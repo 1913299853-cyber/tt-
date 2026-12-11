@@ -2,7 +2,7 @@
 
 [标签说明](../00-%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E.md) · [全部表现标签](../../README.md) · [按基础逻辑查案例](../../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
 
-共 16 例。点击案例名查看图文分析与数据预览。
+共 18 例。点击案例名查看图文分析与数据预览。
 
 | 编号 | 案例报告 | 基础逻辑 | 图片 | 基础数据 |
 | --- | --- | --- | --- | --- |
@@ -40,3 +40,11 @@
 | 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
 | --- | --- | --- | --- | --- |
 | CASE-120 | [My Life in Berkeley｜我的伯克利生活信息图](CASE-120-My-Life-in-Berkeley-我的伯克利生活信息图/分析.md) | 编目型（初判） | [作品图](https://cdn.sanity.io/images/599r6htc/regionalized/f6f0505be1e5d789f45786eeea783bd1fbd6a93d-1000x590.png?auto=format&fit=max&h=590&q=75&w=1000) | 待核验 |
+
+
+## 2026-12-11｜GDUSA／Nightingale案例补充（CASE-125、127）
+
+| 编号 | 案例报告 | 基础逻辑 | 图片预览 | 基础数据 |
+| --- | --- | --- | --- | --- |
+| CASE-125 | [Designing Mars｜火星科学数据叙事](CASE-125-Designing-Mars-火星科学数据叙事/分析.md) | 编目型（初判） | [火星数据图1](https://i0.wp.com/nightingaledvs.com/wp-content/uploads/2026/01/DataVisualization-01.jpg?resize=720%2C360&ssl=1) · [图2](https://i0.wp.com/nightingaledvs.com/wp-content/uploads/2026/01/DataVisualization-02.jpg?resize=720%2C360&ssl=1) | NASA数据主题；原始数据待核验 |
+| CASE-127 | [SAF Sustainability｜新加坡武装部队可持续发展](CASE-127-SAF-Sustainability-新加坡武装部队可持续发展/分析.md) | 编目型 | [官方原图](https://isomer-user-content.by.gov.sg/138/68bbd3e6-859f-4b10-b67c-453741042f2d/cos2025-5--sustainability-efforts-v7_250226-hires61ca5a61-3313-4b1e-ae7f-da1a698ac465.jpg) | 局部指标可见；口径待核验 |

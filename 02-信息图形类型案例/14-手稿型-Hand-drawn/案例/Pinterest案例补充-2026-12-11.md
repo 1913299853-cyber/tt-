@@ -112,3 +112,12 @@ CSV字段建议：case_id、field、value、unit、evidence_status、notes。当
 | original_data |  | 待原图复核 |
 | author_and_date |  | 待核验 |
 | license | 未取得再发布许可 | 已记录 |
+
+
+
+#### 检索候选图片（非原Pin核验）｜CASE-99
+
+![七大洲彩色标注地图候选图](https://2.bp.blogspot.com/-a1v_9zZnjfk/W7JEwb0TYtI/AAAAAAAAJu4/DJcCFApKhP0d0oKkE4swQHpzo-R9d2SqwCLcBGAs/s1600/7%2Bcontinents.png)
+
+- 图片来源：[Seven Continents Map](https://criscrossing.blogspot.com/)
+- 匹配说明：图中直接标注七大洲名称并以不同颜色区分，主题与 CASE-99 地理术语插画地图接近；并非原始 CASE-99 Pin。

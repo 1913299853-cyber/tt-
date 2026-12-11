@@ -112,3 +112,12 @@ CSV字段建议：case_id、field、value、unit、evidence_status、notes。当
 | original_data |  | 待原图复核 |
 | author_and_date |  | 待核验 |
 | license | 未取得再发布许可 | 已记录 |
+
+
+
+#### 检索候选图片（非原Pin核验）｜CASE-91
+
+![零售行业调查数据图候选图](https://d53bpfpeyyyn7.cloudfront.net/Pictures/480xany/5/4/9/3063549_retail2018infographic2_985202.png)
+
+- 图片来源：[Retail Week｜Infographic: Retailers adopt a cautious outlook](https://www.retail-week.com/data/infographic-retailers-adopt-a-cautious-outlook/7028202.article)
+- 匹配说明：同属零售行业调查信息图，以百分比指标、图标和中心商业场景呈现调查结果；数据内容与 CASE-91 并不相同，不可当作原Pin。
