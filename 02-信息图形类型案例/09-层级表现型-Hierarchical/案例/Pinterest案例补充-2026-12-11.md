@@ -11,6 +11,11 @@
 - Pinterest指南/旁证：[来源页](https://guide.pinterest.com/design/infographic-about-the-impact-of-globalization-on-communication/)
 - 作者与发布日期：原作者、发布日期待核；Pinterest页面当前无法展开
 - 图片归档/授权：未下载第三方图片；仅保留链接。公开Pin不等于允许再发布。
+
+#### 检索候选图片（非原Pin核验）
+![沟通要素思维导图](https://d20ohkaloyme4g.cloudfront.net/img/document_thumbnails/d19838423674a8ad21abbdaad8d0b343/thumb_1200_849.png)
+- 图片来源：Studocu 沟通主题思维导图（[打开来源页](https://www.studocu.com/pe/document/universidad-tecnologica-del-peru/ciencias-de-la-comunicacion/mapa-mental-de-la-comunicacion/90307354)）。
+- 核验说明：该图与本案例的主题/结构描述相符，可作为视觉参照；但目前无法证明它就是该 Pinterest Pin 的原始图片，因此不替代原Pin图，也不据此推定作者或授权。
 - 证据等级：中高
 
 ### 五大基础类型主归属（单选）
