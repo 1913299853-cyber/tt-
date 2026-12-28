@@ -1,0 +1,11 @@
+stage_order,stage_id,stage_name_zh,stage_name_en,description,branch_or_note,source_id
+1,01,种植与育苗,Planting and nursery,"种子育苗，幼苗在适宜条件下生长后定植。",生长时间受品种与环境影响；NCA给出约3–4年开始结果的概述，不作为所有产区的硬性常数。,NCA_Lifecycle
+2,02,开花与结果,Flowering and fruiting,"咖啡树开花并形成咖啡果实。",果实成熟颜色与成熟期因品种和环境不同；以成熟果实作为采收判断之一。,NCA_Lifecycle
+3,03,采收,Harvesting,"采摘成熟咖啡果；可采用选择性采摘或一次性采摘等方式。",选择性采摘与条摘是不同采收方式；不可把采收方式与处理法混淆。,NCA_Lifecycle
+4,04,采后分选与处理,Post-harvest sorting and processing,"清理、分选，并进入自然、水洗或蜜处理等路径。",此处是主流程分叉节点；不同产区、设施与生产者的具体工序可能不同。,NCA_FAO_Processing
+5,05,干燥,Drying,"按处理路径进行日晒或机械干燥。",含水率目标因标准与情境而异；FAO老挝手册提到12%情境值，NCA页面提及约11%，不统一成全球单一值。,FAO_Lao_Manual;NCA_Processes
+6,06,脱壳与整理,Hulling and preparation,"脱除干燥后残留的果皮/羊皮纸层，清洁、分级和储存。",具体工序依处理法与加工体系变化。,FAO_Lao_Manual
+7,07,生豆运输与贸易,Green coffee trade,"生豆进入储运、出口与贸易链条。",全球统计以ICO coffee year口径展示，不代表每个国家的自然采收年度。,ICO_CMR_2026_01
+8,08,烘焙,Roasting,"通过热处理使生豆形成烘焙咖啡豆。",烘焙程度属于加工参数，不是采后处理类别。,NCA_Lifecycle
+9,09,研磨与冲煮,Grinding and brewing,"按冲煮方法研磨并与水接触萃取。",研磨粗细、用水和萃取条件依方法而变；本版不设统一参数。,NCA_Brewing
+10,10,杯中饮品,Coffee beverage,"萃取液形成不同咖啡饮品。",Espresso、Americano、Latte等属于饮品/制作类别，不是咖啡植物物种。,NCA_Brewing

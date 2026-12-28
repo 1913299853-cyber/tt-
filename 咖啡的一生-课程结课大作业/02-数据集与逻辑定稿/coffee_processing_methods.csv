@@ -1,0 +1,4 @@
+method_id,method_name_zh,method_name_en,cherry_skin_removed_before_drying,pulp_removed_before_drying,mucilage_retained_during_drying,drying_description,key_process_difference,source_id,scope_note
+P01,自然处理/日晒,Natural/Dry,否,否,是,"整颗咖啡果实干燥，之后脱壳。","果实整体干燥后再脱壳；干燥时间受天气与条件影响。",NCA_Processes;ITC_Coffee_Guide,"一般流程概述；具体操作会因产区和生产者而异。"
+P02,水洗处理,Washed/Wet,是,是,否,"去皮去果肉后，带羊皮纸层的咖啡豆发酵/清洗，再干燥。","果胶黏液通过发酵和清洗去除，之后干燥。",NCA_Processes;FAO_Lao_Manual;ITC_Coffee_Guide,"FAO老挝手册给出当地工序及参数示例，不应推广为全球固定值。"
+P03,蜜处理/去皮自然,Pulped Natural/Honey,是,是,是,"去除果皮和部分果肉，保留部分黏液层后干燥。","保留黏液层的程度会变化，是介于自然与水洗之间的处理路径。",NCA_Processes;ITC_Coffee_Guide,"Honey名称来自黏液层黏稠质地，不是添加蜂蜜。"
