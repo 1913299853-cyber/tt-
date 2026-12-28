@@ -49,4 +49,4 @@
 | CASE-125 | [Designing Mars｜火星科学数据叙事](CASE-125-Designing-Mars-火星科学数据叙事/分析.md) | 编目型（初判） | [火星数据图1](https://i0.wp.com/nightingaledvs.com/wp-content/uploads/2026/01/DataVisualization-01.jpg?resize=720%2C360&ssl=1) · [图2](https://i0.wp.com/nightingaledvs.com/wp-content/uploads/2026/01/DataVisualization-02.jpg?resize=720%2C360&ssl=1) | NASA数据主题；原始数据待核验 |
 | CASE-127 | [SAF Sustainability｜新加坡武装部队可持续发展](CASE-127-SAF-Sustainability-新加坡武装部队可持续发展/分析.md) | 编目型 | [官方原图](https://isomer-user-content.by.gov.sg/138/68bbd3e6-859f-4b10-b67c-453741042f2d/cos2025-5--sustainability-efforts-v7_250226-hires61ca5a61-3313-4b1e-ae7f-da1a698ac465.jpg) | 局部指标可见；口径待核验 |
 
-| CASE-129 | [Fresh Noodles!｜拉面知识信息图](CASE-129-Fresh-Noodles-拉面知识信息图/分析.md) | [编目型（初判）](../../../01-信息图形数据逻辑/03-编目型信息图形概念定义.md) | [原图](CASE-129-Fresh-Noodles-拉面知识信息图/原图/image.webp) | 无可核验数据集 |
+| CASE-129 | [Fresh Noodles!｜拉面知识信息图](CASE-129-Fresh-Noodles-拉面知识信息图/分析.md) | [编目型（初判）](../../../01-信息图形数据逻辑/03-编目型信息图形概念定义.md) | 用户上传图像（待归档） | 无可核验数据集 |
